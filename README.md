@@ -25,7 +25,12 @@ An AI feature can pass every test and still fail in front of users, because nobo
 
 ## My role
 
-I built it: the planning method (how many cases each intent needs, and of which kind), the "what a perfect score hides" figure, the page and the tests.
+| | |
+|---|---|
+| **My contribution** | I chose the problem and the product direction, and decided what shipped. |
+| **Development** | AI-assisted, under my direction. |
+| **AI in the product** | **None.** It plans test cases for AI features, using a formula. |
+| **Evidence and docs** | 9 tests, on made-up sample data. No PRD, and not tried on a real eval set yet. |
 
 ## Product decisions
 
